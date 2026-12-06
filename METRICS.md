@@ -2,7 +2,7 @@
 
 ## Project statistics
 
-Updated: **2026-12-05 20:38 UTC**. Counts are events, not installs or people.
+Updated: **2026-12-06 07:44 UTC**. Counts are events, not installs or people.
 
 | Metric | Count |
 |---|---:|
