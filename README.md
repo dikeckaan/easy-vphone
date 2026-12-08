@@ -91,11 +91,11 @@ Based on the tools from [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-c
 <!-- metrics:start -->
 ## Project statistics
 
-Updated: **2026-12-08 02:13 UTC**. Counts are events, not installs or people.
+Updated: **2026-12-08 18:41 UTC**. Counts are events, not installs or people.
 
 | Metric | Count |
 |---|---:|
-| ZIP downloads across releases | 36 |
+| ZIP downloads across releases | 37 |
 | Stars | 14 |
 | Forks | 3 |
 | Watchers | 0 |
