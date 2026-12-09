@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 18:41 UTC",
+  "updated_at": "2026-12-09 11:36 UTC",
   "repository": {
     "stargazers_count": 14,
     "forks_count": 3,
@@ -13,7 +13,7 @@
       "assets": [
         {
           "name": "easy-vphone-0.3.0-arm64.zip",
-          "downloads": 32,
+          "downloads": 33,
           "bytes": 525642
         },
         {
